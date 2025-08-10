@@ -1,0 +1,3 @@
+(executables
+ (names groups_demo simple)
+ (libraries ubench))
